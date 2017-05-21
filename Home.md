@@ -15,6 +15,7 @@
 - Scripting and programming base on Python(web spider, django...)
 - Devops tools: git, jenkins...
 - Hands-on experience with AWS(EC2, RDS)
+- Two years work experience for an Australia company, Fluent English (spoken and written)
 - Network work experience, training experience for CCIE.
 
 # Self-assessment
